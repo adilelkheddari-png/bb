@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adil Elkheddari — Digital Marketing Student &amp; Web Portfolio</title>
+  <meta name="description" content="Personal portfolio of Adil Elkheddari, Digital Marketing student at École Supérieure de Technologie de Dakhla (ESTD), Morocco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Adil Elkheddari Home">
+        <span class="brand-name">ADIL ELKHEDDARI</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Activities</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-link" data-i18n="nav.about">About</a>
+        <a href="#education" class="mobile-link" data-i18n="nav.education">Education</a>
+        <a href="#skills" class="mobile-link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" class="mobile-link" data-i18n="nav.experience">Activities</a>
+        <a href="#languages" class="mobile-link" data-i18n="nav.languages">Languages &amp; Interests</a>
+        <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <p>Dakhla, Morocco</p>
+        <a href="mailto:adilelkheddari@gmail.com">adilelkheddari@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 01. HERO -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta reveal">
+            <span class="meta-location" data-i18n="hero.location">DAKHLA, MOROCCO — ESTD</span>
+            <span class="meta-rule" aria-hidden="true"></span>
+            <span class="meta-motto">DREAM BIG · BUILD MORE</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            ADIL<br>ELKHEDDARI
+          </h1>
+
+          <p class="hero-role reveal" data-i18n="hero.role">
+            Digital Marketing Student
+          </p>
+
+          <p class="hero-intro reveal" data-i18n="hero.intro">
+            Passionate about digital marketing and emerging technologies, driven by continuous learning, creativity, and professional growth. Focused on contributing to innovative digital projects.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaPrimary">Selected Projects</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaSecondary">
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-footnote reveal">
+            <div class="footnote-item">
+              <span class="footnote-label" data-i18n="hero.foot1Label">Institution</span>
+              <span class="footnote-val">ESTD — Dakhla</span>
+            </div>
+            <div class="footnote-item">
+              <span class="footnote-label" data-i18n="hero.foot2Label">Focus</span>
+              <span class="footnote-val" data-i18n="hero.foot2Val">Digital Marketing &amp; Web</span>
+            </div>
+            <div class="footnote-item">
+              <span class="footnote-label" data-i18n="hero.foot3Label">Languages</span>
+              <span class="footnote-val" data-i18n="hero.foot3Val">FR · EN · AR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-col reveal">
+          <figure class="portrait-frame">
+            <div class="portrait-backing" aria-hidden="true"></div>
+            <div class="portrait-image-wrap">
+              <img src="c:\Users\user\Downloads\WhatsApp Image 2026-12-18 at 17.18.33.jpeg" alt="Portrait of Adil Elkheddari" width="394" height="384">
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="caption-index">00</span>
+              <span class="caption-text" data-i18n="hero.caption">Adil Elkheddari — ESTD Dakhla</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT ME -->
+    <section class="about section section-bordered" id="about">
+      <div class="container editorial-split">
+        <div class="split-aside reveal">
+          <span class="section-index" data-i18n="about.index">01 — ABOUT ME</span>
+          <h2 class="section-heading" data-i18n="about.heading">
+            Strategy, creativity, and digital curiosity.
+          </h2>
+          <blockquote class="editorial-quote" data-i18n="about.quote">
+            “Ambitious, determined, and always ready to learn.”
+          </blockquote>
+        </div>
+
+        <div class="split-main">
+          <div class="about-block reveal">
+            <h3 class="about-subtitle" data-i18n="about.p1Title">Professional Profile</h3>
+            <p class="body-lead" data-i18n="about.p1Text">
+              I am Adil Elkheddari, a Digital Marketing student at École Supérieure de Technologie de Dakhla (ESTD). Passionate about digital marketing and emerging technologies, I combine analytical curiosity with creative execution across web development, brand communication, and market research.
+            </p>
+          </div>
+
+          <div class="about-columns reveal">
+            <div class="about-col">
+              <h3 class="about-subtitle" data-i18n="about.p2Title">Academic Background</h3>
+              <p data-i18n="about.p2Text">
+                With a foundation in economics through my Baccalauréat en Économie (2026) and ongoing specialized studies in Digital Marketing at ESTD, I approach digital projects with both commercial understanding and technical awareness.
+              </p>
+            </div>
+            <div class="about-col">
+              <h3 class="about-subtitle" data-i18n="about.p3Title">Vision &amp; Objectives</h3>
+              <p data-i18n="about.p3Text">
+                Motivated by continuous learning and hands-on experimentation, my objective is to contribute to innovative digital projects—bridging market insights, clean web interfaces, and impactful digital communication.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. EDUCATION -->
+    <section class="education section section-surface" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index" data-i18n="edu.index">02 — EDUCATION</span>
+          <h2 class="section-heading" data-i18n="edu.heading">Academic Path</h2>
+        </div>
+
+        <div class="ledger-list">
+          <article class="ledger-row reveal">
+            <div class="ledger-period">
+              <span class="status-tag status-active" data-i18n="edu.item1Status">In Progress</span>
+            </div>
+            <div class="ledger-primary">
+              <h3 class="ledger-title">École Supérieure de Technologie de Dakhla (ESTD)</h3>
+              <p class="ledger-program" data-i18n="edu.item1Program">Marketing Digital — In Progress</p>
+            </div>
+            <div class="ledger-meta">
+              <span>Dakhla, Morocco</span>
+            </div>
+          </article>
+
+          <article class="ledger-row reveal">
+            <div class="ledger-period">
+              <span class="status-tag">2025</span>
+            </div>
+            <div class="ledger-primary">
+              <h3 class="ledger-title">Baccalauréat en Économie</h3>
+              <p class="ledger-program" data-i18n="edu.item2Program">Economics &amp; Management Foundation</p>
+            </div>
+            <div class="ledger-meta">
+              <span>Morocco</span>
+            </div>
+          </article>
+
+          <article class="ledger-row reveal">
+            <div class="ledger-period">
+              <span class="status-tag status-active" data-i18n="edu.item3Status">In Progress</span>
+            </div>
+            <div class="ledger-primary">
+              <h3 class="ledger-title" data-i18n="edu.item3Title">Formation en Marketing Digital</h3>
+              <p class="ledger-program" data-i18n="edu.item3Program">Ongoing Certification &amp; Practical Training</p>
+            </div>
+            <div class="ledger-meta">
+              <span data-i18n="edu.item3Meta">Certification Track</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. SKILLS -->
+    <section class="skills section section-bordered" id="skills">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index" data-i18n="skills.index">03 — SKILLS</span>
+            <h2 class="section-heading" data-i18n="skills.heading">Core Competencies</h2>
+          </div>
+          <p class="section-summary" data-i18n="skills.summary">
+            A multidisciplinary toolkit uniting digital strategy, audience communication, and foundational web implementation.
+          </p>
+        </div>
+
+        <div class="skills-matrix">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.g1">Marketing &amp; Strategy</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-num">01</span>
+                <div>
+                  <h4 data-i18n="skills.s1">Digital Marketing</h4>
+                  <p data-i18n="skills.s1d">Campaign planning, funnel thinking, and digital channel alignment.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">02</span>
+                <div>
+                  <h4>SEO &amp; SEA</h4>
+                  <p data-i18n="skills.s2d">Search visibility, keyword architecture, and paid search fundamentals.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">03</span>
+                <div>
+                  <h4 data-i18n="skills.s3">Market Research</h4>
+                  <p data-i18n="skills.s3d">Sector diagnostics, tourism analysis, and feasibility studies.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.g2">Brand &amp; Communication</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-num">04</span>
+                <div>
+                  <h4 data-i18n="skills.s4">Social Media Marketing</h4>
+                  <p data-i18n="skills.s4d">Platform storytelling, editorial cadence, and community presence.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">05</span>
+                <div>
+                  <h4 data-i18n="skills.s5">Content Creation</h4>
+                  <p data-i18n="skills.s5d">Visual and written assets tailored for brand consistency.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">06</span>
+                <div>
+                  <h4 data-i18n="skills.s6">Digital Communication</h4>
+                  <p data-i18n="skills.s6d">Clear positioning and audience-centered brand messaging.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.g3">Web &amp; Commerce</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-num">07</span>
+                <div>
+                  <h4 data-i18n="skills.s7">Web Development</h4>
+                  <p data-i18n="skills.s7d">Building clean, structured, responsive web experiences.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">08</span>
+                <div>
+                  <h4>HTML &amp; CSS</h4>
+                  <p data-i18n="skills.s8d">Semantic markup, modern layout grids, and editorial styling.</p>
+                </div>
+              </li>
+              <li class="skill-item">
+                <span class="skill-num">09</span>
+                <div>
+                  <h4>E-commerce</h4>
+                  <p data-i18n="skills.s9d">Online storefront conception, product presentation, and luxury UX.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. SELECTED PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index" data-i18n="proj.index">04 — SELECTED PROJECTS</span>
+            <h2 class="section-heading" data-i18n="proj.heading">Selected Works</h2>
+          </div>
+          <p class="section-summary" data-i18n="proj.summary">
+            Academic and personal initiatives spanning web creation, hospitality market research in Dakhla, and luxury e-commerce.
+          </p>
+        </div>
+
+        <div class="project-spreads">
+          <!-- Project 01 -->
+          <article class="project-spread reveal" data-project="portfolio">
+            <div class="project-visual">
+              <img src="assets/project-portfolio.jpg" alt="Personal Portfolio project editorial mockup on a travertine desk">
+            </div>
+            <div class="project-details">
+              <div class="project-topline">
+                <span class="project-num">01</span>
+                <span class="project-cat" data-i18n="proj.p1Cat">Web Development &amp; Personal Branding</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj.p1Title">Personal Portfolio</h3>
+              <p class="project-desc" data-i18n="proj.p1Desc">
+                Creation of a modern, editorial personal portfolio to present my skills, academic trajectory, and selected projects with clarity and strong visual identity.
+              </p>
+              <div class="project-tags">
+                <span>HTML &amp; CSS</span>
+                <span data-i18n="skills.s7">Web Development</span>
+                <span data-i18n="skills.s6">Digital Communication</span>
+              </div>
+              <button type="button" class="project-trigger" data-project-open="portfolio">
+                <span data-i18n="proj.viewBrief">View Project Brief</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-spread project-spread-reverse reveal" data-project="dakhla">
+            <div class="project-visual">
+              <img src="assets/project-dakhla-hotel.jpg" alt="Coastal boutique hotel overlooking the Dakhla lagoon and dunes">
+            </div>
+            <div class="project-details">
+              <div class="project-topline">
+                <span class="project-num">02</span>
+                <span class="project-cat" data-i18n="proj.p2Cat">Market Research &amp; Feasibility</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj.p2Title">Hotel Market Research — Dakhla</h3>
+              <p class="project-desc" data-i18n="proj.p2Desc">
+                Tourism market analysis and feasibility study for a hotel project in Dakhla, evaluating local hospitality dynamics, demand drivers, and strategic positioning.
+              </p>
+              <div class="project-tags">
+                <span data-i18n="skills.s3">Market Research</span>
+                <span data-i18n="skills.s1">Digital Marketing</span>
+                <span>Dakhla, Morocco</span>
+              </div>
+              <button type="button" class="project-trigger" data-project-open="dakhla">
+                <span data-i18n="proj.viewBrief">View Project Brief</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-spread reveal" data-project="khedarie">
+            <div class="project-visual">
+              <img src="assets/project-khedarie.jpg" alt="KHEDARIÉ minimalist black luxury handbag on a warm stone plinth">
+            </div>
+            <div class="project-details">
+              <div class="project-topline">
+                <span class="project-num">03</span>
+                <span class="project-cat" data-i18n="proj.p3Cat">E-commerce &amp; Brand Concept</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj.p3Title">KHEDARIÉ — E-commerce</h3>
+              <p class="project-desc" data-i18n="proj.p3Desc">
+                Development of an online store dedicated to luxury handbags, combining refined digital merchandising, curated visual storytelling, and modern e-commerce structure.
+              </p>
+              <div class="project-tags">
+                <span>E-commerce</span>
+                <span data-i18n="skills.s5">Content Creation</span>
+                <span>HTML &amp; CSS</span>
+              </div>
+              <button type="button" class="project-trigger" data-project-open="khedarie">
+                <span data-i18n="proj.viewBrief">View Project Brief</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. EXPERIENCE & ACADEMIC ACTIVITIES -->
+    <section class="experience section section-surface" id="experience">
+      <div class="container editorial-split">
+        <div class="split-aside reveal">
+          <span class="section-index" data-i18n="exp.index">05 — EXPERIENCE &amp; ACADEMIC ACTIVITIES</span>
+          <h2 class="section-heading" data-i18n="exp.heading">
+            Applied learning through academic projects.
+          </h2>
+          <p class="aside-note" data-i18n="exp.asideNote">
+            Participation in multidisciplinary academic projects and practical learning activities at ESTD across marketing, web creation, and market analysis.
+          </p>
+        </div>
+
+        <div class="split-main">
+          <div class="activity-list">
+            <article class="activity-item reveal">
+              <span class="activity-tag" data-i18n="exp.a1Tag">Academic Projects</span>
+              <h3 class="activity-title" data-i18n="exp.a1Title">Digital Marketing &amp; Communication</h3>
+              <p data-i18n="exp.a1Desc">
+                Hands-on academic work exploring digital marketing strategy, SEO/SEA concepts, social media planning, and structured digital communication.
+              </p>
+            </article>
+
+            <article class="activity-item reveal">
+              <span class="activity-tag" data-i18n="exp.a2Tag">Practical Creation</span>
+              <h3 class="activity-title" data-i18n="exp.a2Title">Web Development &amp; E-commerce</h3>
+              <p data-i18n="exp.a2Desc">
+                Designing and coding web interfaces with HTML &amp; CSS, translating brand concepts—from personal portfolios to luxury retail—into accessible digital storefronts.
+              </p>
+            </article>
+
+            <article class="activity-item reveal">
+              <span class="activity-tag" data-i18n="exp.a3Tag">Field &amp; Desk Study</span>
+              <h3 class="activity-title" data-i18n="exp.a3Title">Market Research &amp; Feasibility</h3>
+              <p data-i18n="exp.a3Desc">
+                Conducting structured market research and feasibility evaluations, including hospitality and tourism sector analysis in Dakhla.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. LANGUAGES & INTERESTS -->
+    <section class="languages section section-bordered" id="languages">
+      <div class="container dual-editorial">
+        <!-- Languages -->
+        <div class="dual-col reveal">
+          <span class="section-index" data-i18n="lang.index">06 — LANGUAGES</span>
+          <h2 class="section-heading-sm" data-i18n="lang.heading">Multilingual Communication</h2>
+
+          <div class="language-rows">
+            <div class="language-row">
+              <div class="language-head">
+                <span class="language-name" data-i18n="lang.fr">French</span>
+                <span class="language-code">FR</span>
+              </div>
+              <div class="language-bar" aria-hidden="true">
+                <span style="width: 72%;"></span>
+              </div>
+            </div>
+
+            <div class="language-row">
+              <div class="language-head">
+                <span class="language-name" data-i18n="lang.ar">Arabic</span>
+                <span class="language-code">AR</span>
+              </div>
+              <div class="language-bar" aria-hidden="true">
+                <span style="width: 58%;"></span>
+              </div>
+            </div>
+
+            <div class="language-row">
+              <div class="language-head">
+                <span class="language-name" data-i18n="lang.en">English</span>
+                <span class="language-code">EN</span>
+              </div>
+              <div class="language-bar" aria-hidden="true">
+                <span style="width: 48%;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="dual-col reveal">
+          <span class="section-index" data-i18n="int.index">07 — INTERESTS</span>
+          <h2 class="section-heading-sm" data-i18n="int.heading">Curiosities &amp; Pursuits</h2>
+
+          <div class="interest-grid">
+            <div class="interest-cell">
+              <span class="interest-num">01</span>
+              <h3 data-i18n="int.i1">Web Development</h3>
+            </div>
+            <div class="interest-cell">
+              <span class="interest-num">02</span>
+              <h3 data-i18n="int.i2">Digital Marketing</h3>
+            </div>
+            <div class="interest-cell">
+              <span class="interest-num">03</span>
+              <h3 data-i18n="int.i3">Entrepreneurship</h3>
+            </div>
+            <div class="interest-cell">
+              <span class="interest-num">04</span>
+              <h3 data-i18n="int.i4">Travel</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 08. CONTACT & FOOTER -->
+  <footer class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-top reveal">
+        <div class="contact-lead">
+          <span class="section-index section-index-light" data-i18n="contact.index">08 — CONTACT</span>
+          <h2 class="contact-heading" data-i18n="contact.heading">
+            Let’s build something thoughtful together.
+          </h2>
+          <p class="contact-sub" data-i18n="contact.sub">
+            Based in Dakhla, Morocco. Available for academic collaborations, internships, and digital projects.
+          </p>
+        </div>
+        <div class="contact-motto-box">
+          <span>DREAM BIG</span>
+          <span>BUILD MORE</span>
+        </div>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+          <div class="contact-value-row">
+            <a href="mailto:adilelkheddari@gmail.com" class="contact-link">adilelkheddari@gmail.com</a>
+            <button type="button" class="copy-btn" data-copy="adilelkheddari@gmail.com" aria-label="Copy email address" data-i18n="contact.copy">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.phoneLabel">Phone</span>
+          <div class="contact-value-row">
+            <a href="tel:+212612345678" class="contact-link">+212 6 95 77 96 57</a>
+            <button type="button" class="copy-btn" data-copy="+212 6 12 34 56 78" aria-label="Copy phone number" data-i18n="contact.copy">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <div class="contact-value-row">
+            <a href="https://www.linkedin.com/in/adil-elkheddari" target="_blank" rel="noopener noreferrer" class="contact-link">
+              linkedin.com/in/adil-elkheddari <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <div class="contact-value-row">
+            <a href="https://github.com/AdilElkheddari" target="_blank" rel="noopener noreferrer" class="contact-link">
+              github.com/AdilElkheddari <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <p data-i18n="footer.copy">© 2026 Adil Elkheddari — Dakhla, Morocco</p>
+        <a href="#top" class="back-top" data-i18n="footer.top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Project Brief Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span class="modal-category" id="modal-category"></span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project brief">×</button>
+      </div>
+      <div class="modal-image-wrap">
+        <img src="" alt="" id="modal-image">
+      </div>
+      <div class="modal-body">
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-meta-grid">
+          <div>
+            <span class="modal-meta-label" data-i18n="modal.scope">Project Scope</span>
+            <p class="modal-meta-val" id="modal-scope"></p>
+          </div>
+          <div>
+            <span class="modal-meta-label" data-i18n="modal.pillars">Key Focus</span>
+            <p class="modal-meta-val" id="modal-pillars"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
